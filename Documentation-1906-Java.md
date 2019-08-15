@@ -39,5 +39,4 @@ This takes the projects environment variables (URL, USERNAME, PASSWORD)
 
 
 For more information, follow the link below
-**Link**
 https://docs.google.com/document/d/1wwOwbRwZacCETPGSH-Dl6AsRMJF7dXXD_sURS4T-Huk/edit?usp=sharing
