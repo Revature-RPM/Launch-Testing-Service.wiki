@@ -21,7 +21,23 @@ The following environment variables need to be defined in order to be able to ru
 * AWS_REGION (Depending on the region where the S3 bucket is going to be located)
 
 
+**How to run:**
+Right now, this is still a Proof of Concept and hasn’t yet been integrated into the RPM project.
+To run this using Postman, follow the following steps.
+1. Spin up the Launch-Testing-Service on your IDE (make sure you get the Arrow green)
+2. Open up Postman and make a POST request to 
+localhost:9090/deployment
+3. The following details are required as Body parameters
+* projectId
+* gitHubUrl
+* pomLocation
+* connVariables
+This takes the projects environment variables (URL, USERNAME, PASSWORD)
+* envVariables
+* sqlScript
 
 
+
+For more information, follow the link below
 **Link**
 https://docs.google.com/document/d/1wwOwbRwZacCETPGSH-Dl6AsRMJF7dXXD_sURS4T-Huk/edit?usp=sharing
