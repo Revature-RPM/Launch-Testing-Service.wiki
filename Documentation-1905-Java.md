@@ -19,16 +19,7 @@ The following environment variables need to be defined in order to be able to ru
 * AWS_ACCESS_KEY_ID (access key ID)
 * AWS_SECRET_ACCESS_KEY (secret access key)
 * AWS_REGION (Depending on the region where the S3 bucket is going to be located)
-Application.yml
-This file contains many configurations that are needed to run the project.
 
-
-
-
-
-
-
-Details
 
 
 
