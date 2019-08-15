@@ -32,3 +32,5 @@ Details
 
 
 
+**Link**
+https://docs.google.com/document/d/1wwOwbRwZacCETPGSH-Dl6AsRMJF7dXXD_sURS4T-Huk/edit?usp=sharing
