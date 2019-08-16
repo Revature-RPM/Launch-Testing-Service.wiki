@@ -1,4 +1,4 @@
-**JAVA - JUN 19 (USF)**
+**JAVA - MAY 19 (USF)**
 **Launch and Testing Service Configuration**
 **August 14, 2019**
 
